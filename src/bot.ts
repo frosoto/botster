@@ -241,7 +241,7 @@ client.on("messageCreate", async msg => {
     }
 
     // jabbers if pinged (as long as it doesnt conflict with the "is it true")
-    if (msg.mentions.has(client.user) && msg.content.toLowerCase().replace(/\s/g,"") != "<@1471709531363872901>isthistrue") {
+    if (msg.mentions.has(client.user) && msg.content.toLowerCase().replace(/\s/g,"") != "<@1471709531363872901>isthistrue" && args[1] != "yes/no") {
         jabber(msg,rng(2,14))
     }
 
@@ -265,6 +265,15 @@ client.on("messageCreate", async msg => {
         }
     }
 
+    // @botster is this true: has a 50/50 chance to say it's true, otherwise it says Nuh uh
+    else if (args[1] === "yes/no") {
+        // 50/50 chance 
+        if (rng(1,2) === 1) {
+            respond(msg, "yes!!", true, [])
+        } else {
+            respond(msg, "noo!!", true, [])
+        }
+    }
     if ((msg.content.toLowerCase().includes("clanker") || msg.content.toLowerCase().includes("clanka")
     || msg.content.toLowerCase().includes("wireback") || msg.content.toLowerCase().includes("tinskin")) && get_opted(msg.author.id)) {
         respond(msg, "that's not a very nice word :(", true, [])
