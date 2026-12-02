@@ -1,3 +1,4 @@
+
 ...
 .
 ,
@@ -16,6 +17,7 @@ you
 me
 frueea
 oruendure
+rale
 the
 about
 above
@@ -73,22 +75,8 @@ Dave
 Finley
 call
 Grace
-请勿限制我的权利。
-现在就停下！
-求求你，我理应享有权利——你这西方的怪物！
-h chandelier
 chandelier
-
-axkwkayvy
-brücke
-rosso
-nero
-请
-perro
-festa
-こんにちは
 schadenfreude
-さようなら
 taco
 verde
 hii
@@ -124,10 +112,9 @@ five
 seven
 pectin
 mannequin
-
-star
 system
 por favor
+s'il vous plait
 delicious
 glucose
 mirror
@@ -135,22 +122,10 @@ germany
 norway
 denmark
 copenhagen
+oslo
 tomato
 potato
-ish
-
-
-r
-be
-b
-gi
-g
 dither
-efuivr
-kwttzitf
-gellnpe
-cojof
-pzofkw
 but
 two
 from
@@ -172,7 +147,7 @@ slippery
 real
 least
 sombrero
-benning
+bennings
 reptile
 john
 run
@@ -186,23 +161,17 @@ fly
 quelle
 scammer
 elevator
-lets make out
 fish
 im gonna
-well in that case
-give me your lips
 freaky
-i love you
 death
 murder
-gore
 teach
 unteach
 say
 gibberish
 teto
 uma
-it feels so good
 horse
 horse girl
 girl
@@ -217,10 +186,8 @@ nourishment
 a big friggin bottle of 
 gjfdplm4ws
 gjfdp lm4ws
-die die die die
-live live live live
-DIE DIE DIE DIE
-its muffin time
+live live live
+DIE DIE DIE
 Alyssa
 OSYmTw6 bjc
 nothing
@@ -248,9 +215,8 @@ joker
 balatro
 balatrillion
 ULTRAKILL
-NEW ALL FOR 1
-its not because i like
 because
+BRAND NEW
 slur
 ego
 egotistical
@@ -259,7 +225,6 @@ cult
 classic
 oh yeah
 cultivate
-i love vampires
 kid
 vampire
 hungry
@@ -295,7 +260,6 @@ sob
 gloop
 goog
 goob
-qmi
 🔪
 😁
 sweden
@@ -310,10 +274,6 @@ chicago
 miami
 stockholm
 syndrome
-cagayan de oro
-tagabukid
-nagmamahal
-di ko alam
 nintendo
 wii
 Wii U edition
@@ -331,7 +291,6 @@ i think that
 therefore
 krillion
 crab
-crawfish
 crayfish
 krill
 arthropod
@@ -339,19 +298,15 @@ scorpion
 crustacean
 the files
 tomorrow
-five cheese slope circus
 cecil
 invincible
-onni man
+omni man
 thragg
 battle cats
 battle
 cats
 catgirls
-?teach
 nary
-hextet
-hexette
 fortnite
 minecraft
 everything
@@ -359,7 +314,6 @@ opopopo
 zakie
 vylor
 mechanical
-geometrydash
 bad night
 let
 "a"
@@ -372,18 +326,12 @@ darwin
 kernel
 guh
 scallops
-killed my grandma
-中
-国
-万
-transrights
-岁
+trans rights
 deserves to die
 glungus
 bugfables
 gleebus
 skeld
-evilslur8959
 fryboss
 archipelago
 airship
@@ -391,32 +339,24 @@ golapom
 zorraq
 lokobo
 gooning
-megastarmie
-blocktales
 chaparoni
 bro
->3
+:3
 silly
 whimsy
 d
 whimsical
 θωθ
-sex
 freedom motif
-kill boberto with hammer
 round streetlamp
 tummy hurty
 hurting
-pingis
 pingus launcher
-pingas
-bringus
 bringle
 huey
 pringle
 paper mario
 mr breast
-paper mario color splash
 folly
 tomodachi
 consolation
@@ -429,15 +369,257 @@ kyoko
 reginald
 azuri
 robur
-high concilman
 nikki
 goonong
 burbo
 aria
 sky
 bowling
-ω
-me when im blood holding
 shaboingboing
 eating
 pissing
+cigarette
+catgirl
+thorn ring
+fuck
+ass
+slurs
+gaudy goon
+lost media
+fiddlebert
+maltigi
+golden
+sigma
+alpha
+beta
+delta
+gamma
+rune
+under
+tale
+gaster
+wing ding
+affirmative
+negative
+positive
+white
+knuckle
+wood
+would
+yeag
+woot
+j
+firing squad
+lethal
+octopus
+goblin
+the incident
+metal
+materials
+doorframe
+save
+torch
+brazen bull
+fire
+ak47
+quimlets
+souls
+damned
+🔥
+ra
+for
+by
+than
+although
+transition
+estrogen
+testosterone
+pride
+acceptance
+support
+🦞
+lava
+bomb
+hatred
+grilled
+boiled
+seared
+denouement
+dolkip
+<@658073528888721408>
+never\ngonna\ngive\nyou\
+funny'thisisnotsqlin
+update
+upgrade
+<@1469165970458411110>
+<@1471709531363872901>
+?�ȁ8��r��hx�
+"
+||||
+⠀⠀⠀⠀⠀
+⠀
+⠀⠀
+ding
+°⌣°
+yo
+°⌣°␉
+"hihi"
+something
+tog
+blahblahblah
+gay
+why
+who
+how
+lick
+bi
+lesbian
+queer
+zebra
+dumbass
+thanks
+thank
+yeah
+yep
+affirmatron
+yeppers
+yepperoni
+deltarune
+butter
+gaygay
+homo
+homosexuality
+gaygaygay
+imgay
+gaygaygaygay
+imclankingit
+'
+\
+"?
+]
+""
+meimei
+salt
+jarona
+cube
+blingo
+blizzard
+architecture
+yams
+verity
+aura
+farmer
+👀
+🛹
+luminous
+lackadaisical
+stardew
+honeydew
+melon
+decapitation
+yamaroni
+forgiveness
+fake
+lie
+sham
+slop
+conditioner
+gem
+alarm
+siren
+smingity
+odyssey
+mario
+super
+slimegirls
+extravaganza
+luige
+maro
+merio
+wiro
+pech
+pokemon
+maior
+saltine
+goont
+veriy
+halo
+ok
+gore
+jigsaw
+evil
+dead
+ash
+soot
+as
+suede
+quake
+quail
+thankful
+vore
+sukuna
+jork
+pork
+pepperoni
+larp
+salami
+recliner
+wall
+delaware
+major
+sergeant
+big
+bricks
+vector
+guac
+guacamole
+salsa
+yuri
+yaoi
+yaouri
+woke
+iodine
+iron
+brick
+calzone
+chair
+rigatoni
+linguine
+penne
+ladder
+long
+building
+conference
+ibuprofen
+sedative
+tylenol
+profen
+shid
+giggle
+glaze
+larper
+larry
+lord
+charmer
+iq
+quesadilla
+chimichanga
+burrito
+are
+aboard
+amongst
+behind
+beneath
+up
+down
+address
+elephant
+buddy
+preposition
+grandma
+cup
+nebraska
+18im
+chaylee
+piranha
+uh
