@@ -283,6 +283,7 @@ client.on("messageCreate", async msg => {
         respond(msg, "OMG I'm such a big fan of " + args[0] + " " + args[1], true, [])
     }
 
+    const strippedMsg = msg.content.toLowerCase().replaceAll(/['!.,?;:0-9\s]/g, "")
     if (msg.content.toLowerCase().replaceAll(/['!.,?;:0-9\s]/g, "").endsWith("thegreatergood") && get_opted(msg.author.id)) {
         respond(msg, "THE GREATER GOOD", false, [])
     }
@@ -291,7 +292,7 @@ client.on("messageCreate", async msg => {
         respond(msg, "heh... you're so welcome... B)", true, [])
     }
 
-    if (msg.content.toLowerCase().replaceAll(/['!.,?;:0-9\s]/g, "") === "hibotster") {
+    if (strippedMsg.endsWith("hibotster") || strippedMsg.endsWith("hiibotster") || strippedMsg.endsWith("hiiibotster")) {
         respond(msg, "omg hii !!", true, [])
     }
 
