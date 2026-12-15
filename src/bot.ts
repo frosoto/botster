@@ -241,7 +241,7 @@ client.on("messageCreate", async msg => {
     }
 
     // jabbers if pinged (as long as it doesnt conflict with the "is it true")
-    if (msg.mentions.has(client.user) && msg.content.toLowerCase().replace(/\s/g,"") != "<@1471709531363872901>isthistrue" && args[1] != "yes/no") {
+    if (msg.mentions.has(client.user) && msg.content.toLowerCase().replace(/\s/g,"") != "<@1471709531363872901>isthistrue" && args[1] != "yes/no" && args[1] != "y/n") {
         jabber(msg,rng(2,14))
     }
 
@@ -266,7 +266,7 @@ client.on("messageCreate", async msg => {
     }
 
     // @botster is this true: has a 50/50 chance to say it's true, otherwise it says Nuh uh
-    else if (args[1] === "yes/no") {
+    else if (args[1] === "yes/no" || args[1] === "y/n") {
         // 50/50 chance 
         if (rng(1,2) === 1) {
             respond(msg, "yes!!", true, [])
@@ -287,8 +287,12 @@ client.on("messageCreate", async msg => {
         respond(msg, "THE GREATER GOOD", false, [])
     }
 
-    if (msg.content.toLowerCase().replaceAll(/['!.,?;:0-9\s]/g, "") === "thanksbotster") {
+    if (msg.content.toLowerCase().replaceAll(/['!.,?;:0-9\s]/g, "") === "thanksbotster" || msg.content.toLowerCase().replaceAll(/['!.,?;:0-9\s]/g, "") === "thankyoubotster") {
         respond(msg, "heh... you're so welcome... B)", true, [])
+    }
+
+    if (msg.content.toLowerCase().replaceAll(/['!.,?;:0-9\s]/g, "") === "hibotster") {
+        respond(msg, "omg hii !!", true, [])
     }
 
     if (msg.content.toLowerCase().replaceAll(/['!.,?;:0-9\s]/g, "").endsWith("sorrybotster")) {
@@ -444,6 +448,10 @@ client.on("messageCreate", async msg => {
         } else {
             jabber(msg, rng(2,8))
         }
+    }
+
+    else if (args[0].toLowerCase() === "?wordold") {
+	jabber(msg, 1)
     }
 
     // ?vocabulary: sends the vocabulary.md file
