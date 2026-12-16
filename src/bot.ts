@@ -1,7 +1,7 @@
 // import discord.js
 import { ChannelManager, Client, EmbedBuilder, Events, GatewayIntentBits, Message, Partials, TextChannel, ActivityType, ButtonStyle, ButtonBuilder, Options } from "discord.js";
 import fs from 'fs'; import path from 'path';
-import { Database } from "node:sqlite";
+import { DatabaseSync } from "node:sqlite";
 import { Pagination } from 'pagination.djs';
 import { create, all } from 'mathjs'
 
@@ -35,7 +35,7 @@ const blacklistedChannels = [
     "1471736004053303458"
 ]
 
-const db = new Database("opts.sqlite");
+const db = new DatabaseSync("opts.sqlite");
 db.run("create table if not exists gamerings (user_id text, opted_in boolean);");
 
 function opt_in(user_id: string, opted: boolean) {
