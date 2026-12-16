@@ -1,7 +1,7 @@
 // import discord.js
 import { ChannelManager, Client, EmbedBuilder, Events, GatewayIntentBits, Message, Partials, TextChannel, ActivityType, ButtonStyle, ButtonBuilder, Options } from "discord.js";
 import fs from 'fs'; import path from 'path';
-import { Database } from "bun:sqlite";
+import { Database } from "node:sqlite";
 import { Pagination } from 'pagination.djs';
 import { create, all } from 'mathjs'
 
