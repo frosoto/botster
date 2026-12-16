@@ -36,29 +36,29 @@ const blacklistedChannels = [
 ]
 
 const db = new DatabaseSync("opts.sqlite");
-db.run("create table if not exists gamerings (user_id text, opted_in boolean);");
+db.exec("create table if not exists gamerings (user_id text, opted_in boolean);");
 
 function opt_in(user_id: string, opted: boolean) {
     console.log(user_id, opted)
-    let stmt = db.query("select * from gamerings where user_id = ?");
+    let stmt = db.prepare("select * from gamerings where user_id = ?");
     let rows = stmt.all(user_id);
     if (rows.length > 0) {
         // update
-        db.run("update gamerings set opted_in = ? where user_id = ?", [
+        db.exec("update gamerings set opted_in = ? where user_id = ?", [
             opted,
             user_id
         ]);
     }
     else {
         // insert
-        db.run("insert into gamerings (user_id, opted_in) values (?, ?)", [
+        db.exec("insert into gamerings (user_id, opted_in) values (?, ?)", [
             user_id,
             opted
         ]);
     }
 }
 function get_opted(user_id: string): boolean {
-    let stmt = db.query("select * from gamerings where user_id = ?");
+    let stmt = db.prepare("select * from gamerings where user_id = ?");
     let rows = stmt.all(user_id);
     if (rows.length > 0) {
         return (rows[0] as any).opted_in;
