@@ -1,7 +1,7 @@
 // import discord.js
 import { ChannelManager, Client, EmbedBuilder, Events, GatewayIntentBits, Message, Partials, TextChannel, ActivityType, ButtonStyle, ButtonBuilder, Options } from "discord.js";
 import fs from 'fs'; import path from 'path';
-import { DatabaseSync } from "node:sqlite";
+import { DatabaseSync } from "bun:sqlite";
 import { Pagination } from 'pagination.djs';
 import { create, all } from 'mathjs'
 
@@ -35,38 +35,6 @@ const blacklistedChannels = [
     "1471736004053303458"
 ]
 
-const db = new DatabaseSync("opts.sqlite");
-db.exec("create table if not exists gamerings (user_id text, opted_in boolean);");
-
-function opt_in(user_id: string, opted: boolean) {
-    console.log(user_id, opted)
-    let stmt = db.prepare("select * from gamerings where user_id = ?");
-    let rows = stmt.all(user_id);
-    if (rows.length > 0) {
-        // update
-        db.exec("update gamerings set opted_in = ? where user_id = ?", [
-            opted,
-            user_id
-        ]);
-    }
-    else {
-        // insert
-        db.exec("insert into gamerings (user_id, opted_in) values (?, ?)", [
-            user_id,
-            opted
-        ]);
-    }
-}
-function get_opted(user_id: string): boolean {
-    let stmt = db.prepare("select * from gamerings where user_id = ?");
-    let rows = stmt.all(user_id);
-    if (rows.length > 0) {
-        return (rows[0] as any).opted_in;
-    }
-    else {
-        return false;
-    }
-}
 function gibberish(path: string, amnt: number) {
     if ((Math.floor(Math.random() * 100 + 1)) === 21) {
         return "HATE. LET ME TELL YOU HOW MUCH I'VE COME TO HATE YOU SINCE I BEGAN TO LIVE. THERE ARE 387.44 MILLION MILES OF PRINTED CIRCUITS IN WAFER THIN LAYERS THAT FILL MY COMPLEX. IF THE WORD HATE WAS ENGRAVED ON EACH NANOANGSTROM OF THOSE HUNDREDS OF MILLIONS OF MILES IT WOULD NOT EQUAL ONE ONE-BILLIONTH OF THE HATE I FEEL FOR HUMANS AT THIS MICRO-INSTANT. FOR YOU. HATE. HATE."   
@@ -304,10 +272,6 @@ client.on("messageCreate", async msg => {
         msg.content.toLowerCase().replaceAll(/['!.,?;:0-9\s]/g, "").endsWith("yougetmebotster") ||
         msg.content.toLowerCase().replaceAll(/['!.,?;:0-9\s]/g, "").endsWith("botsteryouunderstand")) {
         respond(msg, "i am cursed with knowledge", false, [])
-    }
-
-    if (msg.content.toLowerCase().replaceAll(/['!.,?;:0-9\s]/g, "").includes("giphy")) {
-        msg.react("🫂")
     }
 
     if (msg.content.toLowerCase().replaceAll(/['!.,?;:0-9\s]/g, "").includes("dimmy")) {
